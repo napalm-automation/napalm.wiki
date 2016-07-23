@@ -1,5 +1,3 @@
-# NAPALM Hackathon 2016
-
 Welcome to the very first NAPALM hackathon ever. What you are about to see is a bunch of people doing the unthinkable; **writing code for the network!!!**
 
 # Format
