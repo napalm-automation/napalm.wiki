@@ -1,8 +1,11 @@
 
 Welcome to the very first NAPALM hackathon ever. What you are about to see is a bunch of people doing the unthinkable; **`writing code for the network!!!`**
 
-Date: 17, 18th of September
-Location: [[See here][location]]
+
+| Napalm Hackathon | |
+| ---      | ---------------------- |
+| Date     | 17, 18th of September  |
+| Location | [[See here|Hackathon 2016/Location]]  |
 
 # Format
 
